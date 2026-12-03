@@ -1,0 +1,10 @@
+{
+  "name": "wisp-relay",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "wisp-server-node --port ${PORT:-8080}"
+  },
+  "dependencies": {
+    "wisp-server-node": "latest"
+  }
+}
